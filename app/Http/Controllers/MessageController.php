@@ -25,7 +25,6 @@ class MessageController extends Controller
         $message = Message::create($validated);
 
         return response()->json([
-            'message' => 'Message sent successfully.',
             'data' => $message,
         ], 201);
     }
