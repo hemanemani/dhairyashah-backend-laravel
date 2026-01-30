@@ -6,7 +6,10 @@ return [
 
     'allowed_methods' => ['*'],
 
-    'allowed_origins' => ['http://localhost:3000'],
+    'allowed_origins' => explode(
+        ',',
+        env('CORS_ALLOWED_ORIGINS', 'http://localhost:3000,https://api.shahdhairya.in')
+    ),
 
     'allowed_origins_patterns' => [],
 

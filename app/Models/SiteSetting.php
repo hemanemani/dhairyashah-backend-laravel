@@ -16,7 +16,7 @@ class SiteSetting extends Model
         'about_sub_second_heading', 'about_sub_second_desc',
         'about_sub_third_heading', 'about_sub_third_desc',
         'about_img_url',
-        'project_heading', 'project_desc',
+        'project_heading', 'project_desc', 'projects',
         'project_sub_one_heading', 'project_sub_one_desc', 'project_sub_one_img_url',
         'project_sub_second_heading', 'project_sub_second_desc', 'project_sub_second_img_url',
         'insights_heading', 'insights_desc',
@@ -31,5 +31,6 @@ class SiteSetting extends Model
     ];
     protected $casts = [
         'statement_testimonial' => 'array',
+        'projects' => 'array',
     ];
 }
